@@ -1,0 +1,28 @@
+body {
+    font-family: Arial;
+    background: #f5f7fb;
+}
+
+.hero {
+    height: 70vh;
+    background: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)),
+    url("https://images.unsplash.com/photo-1588072432836-e10032774350");
+    background-size: cover;
+    background-position: center;
+}
+
+.card img {
+    height: 180px;
+    object-fit: cover;
+}
+
+.hover-card {
+    transition: 0.3s;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.hover-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
